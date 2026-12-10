@@ -6,28 +6,41 @@ int main(){
 
     parsing();
     
-    /*
-    cout << "mode: " << state << endl;
-    cout << "algorithm: " << algorithm << endl;
-    cout << "q: " << q << endl;
-    cout << "lastInstance: " << lastInstance << endl;
-    cout << "processnumber: " << processnumber << endl;
-
-    for (size_t i = 0 ; i < processes.size(); i++)
+    switch(algo)
     {
-        cout << processes[i].name << " " 
-            << processes[i].arrivaltime << " "
-            << processes[i].servicetime << " "
-            << processes[i].priority << endl;
+        case 1:
+        {
+            vector<char> timeline=fcfs(processes,lastInstance);
+            printOut(timeline,"FCFS",lastInstance);
+            break;
+        }
+        case 2:
+        {
+            vector<char> timeline=rr(processes,lastInstance,q);
+            printOut(timeline,"RR-" + to_string(q),lastInstance);
+            break;
+        }
+        case 3:
+        {
+            vector<char> timeline=spn(processes,lastInstance);
+            printOut(timeline,"SPN",lastInstance);
+            break;
+        }
+        case 5:
+        {
+            vector<char> timeline=hrrn(processes,lastInstance);
+            printOut(timeline,"HRRN",lastInstance);
+            break;
+        }
+        default:
+            cerr << "Unknown algorithm number" << endl;
+        
     }
-
-    */
-
-    string s = "AAABBBBBBCCCCDDDDDEE";
-    vector<char> timeline(s.begin(),s.end());
-    printOut(timeline,"FCFS",lastInstance);
 
 
 
     return 0;
 }
+
+
+//testing haga fel git
