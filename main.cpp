@@ -6,6 +6,7 @@ int main(){
 
     parsing();
     
+    /*
     cout << "mode: " << state << endl;
     cout << "algorithm: " << algorithm << endl;
     cout << "q: " << q << endl;
@@ -19,6 +20,12 @@ int main(){
             << processes[i].servicetime << " "
             << processes[i].priority << endl;
     }
+
+    */
+
+    string s = "AAABBBBBBCCCCDDDDDEE";
+    vector<char> timeline(s.begin(),s.end());
+    printOut(timeline,"FCFS",lastInstance);
 
 
 
