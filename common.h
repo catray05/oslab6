@@ -50,6 +50,7 @@ vector<char> aging(vector<Process>, int lastInstance,int q);
 //fel rr wel aging htla2y q, de quantum. Maximum number of time units eli el process mmkn t run lehad ma tfksha w takhod wahda tanya
 
 void parsing();
+void printOut(vector<char> timeline, string title, int lastInstance);
 
 #endif //b2fl el if eli fo2. Y3ne lw mesh defined, edkhol 22ra. lw defined, dont.
 //de btfdne f hetet en lw kaza wahda include el common_h fa matknsh mtkrra ktir, compiler hayday2 
