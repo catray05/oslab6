@@ -23,8 +23,8 @@ int main(){
 
     */
 
-    vector<char> timeline=fcfs(processes,lastInstance);
-    printOut(timeline,"FCFS",lastInstance);
+    vector<char> timeline=rr(processes,lastInstance,q);
+    printOut(timeline,"RR-"+ to_string(q),lastInstance);
 
 
 
