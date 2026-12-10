@@ -23,7 +23,7 @@ const char IDLE = '%'; //idle blnesba ll cpu, de ay symbol 3ady 3shan bs lama n 
 
 
 
-extern int algorithm;
+extern int algo;
 extern int q;
 extern string state;
 extern int lastInstance;
