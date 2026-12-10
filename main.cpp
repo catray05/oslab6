@@ -8,7 +8,7 @@ int main(){
     
     /*
     cout << "mode: " << state << endl;
-    cout << "algorithm: " << algorithm << endl;
+    cout << "algorithm: " << algo << endl;
     cout << "q: " << q << endl;
     cout << "lastInstance: " << lastInstance << endl;
     cout << "processnumber: " << processnumber << endl;
@@ -23,8 +23,7 @@ int main(){
 
     */
 
-    string s = "AAABBBBBBCCCCDDDDDEE";
-    vector<char> timeline(s.begin(),s.end());
+    vector<char> timeline=fcfs(processes,lastInstance);
     printOut(timeline,"FCFS",lastInstance);
 
 
