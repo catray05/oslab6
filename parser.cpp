@@ -4,7 +4,7 @@
 #include <iostream>
 using namespace std;
 
-int algorithm;
+int algo;
 int q = -1;
 string state;
 int lastInstance;
@@ -25,11 +25,11 @@ void parsing(){
     size_t pos = token.find('-');
     if(pos == string::npos) {
         //mfish - , rkm wahed
-        algorithm = stoi(token);
+        algo = stoi(token);
     }
     else {
         string first = token.substr(0,pos);
-        algorithm = stoi(first);
+        algo = stoi(first);
         string second = token.substr(pos+1);
         q = stoi(second);
         
@@ -64,7 +64,7 @@ void parsing(){
         string arrtime = pinformation.substr(pos+1,pos2-pos-1);
         p.arrivaltime = stoi(arrtime);
 
-        if (algorithm == 8)
+        if (algo == 8)
         {
             string pr = pinformation.substr(pos2+1);
             p.priority = stoi(pr);
