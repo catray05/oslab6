@@ -11,14 +11,37 @@ int main(){
         case 1:
         {
             vector<char> timeline=fcfs(processes,lastInstance);
-            //printOut(timeline,"FCFS",lastInstance);
-            statsprint(timeline,"FCFS",lastInstance);
+            if(state == "trace")
+                printOut(timeline,"FCFS",lastInstance);
+            else if (state == "stats")
+                statsprint(timeline,"FCFS",lastInstance);
             break;
         }
         case 2:
         {
             vector<char> timeline=rr(processes,lastInstance,q);
+            if(state == "trace")
             printOut(timeline,"RR-" + to_string(q),lastInstance);
+        else if (state == "stats")
+                statsprint(timeline,"RR-" + to_string(q),lastInstance);
+            break;
+        }
+        case 3:
+        {
+            vector<char> timeline=spn(processes,lastInstance);
+            if(state == "trace")
+            printOut(timeline,"SPN",lastInstance);
+        else if (state == "stats")
+                statsprint(timeline,"SPN",lastInstance);
+            break;
+        }
+        case 5:
+        {
+            vector<char> timeline=hrrn(processes,lastInstance);
+            if(state == "trace")
+            printOut(timeline,"HRRN",lastInstance);
+        else if (state == "stats")
+                statsprint(timeline,"HRRN",lastInstance);
             break;
         }
         default:
