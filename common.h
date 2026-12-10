@@ -51,7 +51,7 @@ vector<char> aging(vector<Process>, int lastInstance,int q);
 
 void parsing();
 void printOut(vector<char> timeline, string title, int lastInstance);
-
+void statsprint(vector<char> timeline,string title, int lastInstance);
 #endif //b2fl el if eli fo2. Y3ne lw mesh defined, edkhol 22ra. lw defined, dont.
 //de btfdne f hetet en lw kaza wahda include el common_h fa matknsh mtkrra ktir, compiler hayday2 
 //mesh 'make it pretty' issue, de COMPILER issue

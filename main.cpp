@@ -11,7 +11,8 @@ int main(){
         case 1:
         {
             vector<char> timeline=fcfs(processes,lastInstance);
-            printOut(timeline,"FCFS",lastInstance);
+            //printOut(timeline,"FCFS",lastInstance);
+            statsprint(timeline,"FCFS",lastInstance);
             break;
         }
         case 2:
