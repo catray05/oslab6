@@ -5,6 +5,7 @@
 //3shan tst3mle el .h hoty f awel el .cpp files #include common.h
 
 #include <vector>
+#include <string>
 using namespace std;
 
 
@@ -18,6 +19,20 @@ struct Process {
 };
 
 const char IDLE = '%'; //idle blnesba ll cpu, de ay symbol 3ady 3shan bs lama n trace n3rf en el % y3ne el cpu fady
+
+
+
+
+extern int algorithm;
+extern int q;
+extern string state;
+extern int lastInstance;
+extern int processnumber;
+extern vector<Process> processes;
+
+
+
+
 
 //kol algorithm hatrg3le timeline, fa vector ashal haga
 //el timeline feha lastInstance entries, kol entry heya time unit wahda
@@ -34,7 +49,7 @@ vector<char> aging(vector<Process>, int lastInstance,int q);
 
 //fel rr wel aging htla2y q, de quantum. Maximum number of time units eli el process mmkn t run lehad ma tfksha w takhod wahda tanya
 
-
+void parsing();
 
 #endif //b2fl el if eli fo2. Y3ne lw mesh defined, edkhol 22ra. lw defined, dont.
 //de btfdne f hetet en lw kaza wahda include el common_h fa matknsh mtkrra ktir, compiler hayday2 
