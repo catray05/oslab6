@@ -35,6 +35,15 @@ int main(){
                 statsprint(timeline,"SPN",lastInstance);
             break;
         }
+        case 4:
+        {
+            vector<char> timeline=srt(processes,lastInstance);
+            if(state == "trace")
+            printOut(timeline,"SRT",lastInstance);
+        else if (state == "stats")
+                statsprint(timeline,"SRT",lastInstance);
+            break;
+        }
         case 5:
         {
             vector<char> timeline=hrrn(processes,lastInstance);
