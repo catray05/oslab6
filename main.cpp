@@ -62,6 +62,15 @@ int main(){
                 statsprint(timeline,"FB-1",lastInstance);
             break;
         }
+        case 8:
+        {
+            vector<char> timeline=aging(processes,lastInstance,q);
+            if(state == "trace")
+            printOut(timeline,"Aging",lastInstance);
+        else if (state == "stats")
+                statsprint(timeline,"Aging",lastInstance);
+            break;
+        }
         default:
             cerr << "Unknown algorithm number" << endl;
         
