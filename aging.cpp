@@ -30,8 +30,24 @@ vector<char> aging(vector<Process> processes, int lastInstance,int q){
                 }
             }
             chosenprocidx=waiting[bestpos];
-            timeline.push_back(processes[chosenprocidx].name);
-            currtime++;
+            for(int j=0;j<q&&currtime<lastInstance;j++){
+                timeline.push_back(processes[chosenprocidx].name);
+                currtime++;
+            }
+            while(i<processes.size()&&processes[i].arrivaltime<=currtime){
+                waiting.push_back(i);
+                priorities.push_back(processes[i].priority);
+                i++;
+            }
+            for(int j=0;j<waiting.size();j++){
+                int idx=waiting[j];
+                if(idx==chosenprocidx)
+                    priorities[idx]=processes[idx].priority;
+                else
+                    priorities[idx]++;
+            }
+            waiting.erase(waiting.begin()+bestpos);
+            waiting.push_back(chosenprocidx);
         }
     }
     return timeline;
