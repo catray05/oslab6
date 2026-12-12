@@ -53,6 +53,15 @@ int main(){
                 statsprint(timeline,"FB-1",lastInstance);
             break;
         }
+        case 7:
+        {
+            vector<char> timeline=fb2i(processes,lastInstance);
+            if(state == "trace")
+            printOut(timeline,"FB-2i",lastInstance);
+        else if (state == "stats")
+                statsprint(timeline,"FB-2i",lastInstance);
+            break;
+        }
         default:
             cerr << "Unknown algorithm number" << endl;
         
