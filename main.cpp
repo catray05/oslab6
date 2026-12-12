@@ -4,8 +4,13 @@ using namespace std;
 
 int main(){
 
+    int algo,q;
     parsing();
     
+    for(size_t i =0; i < commaalgo.size();i++)
+    {
+        algo = commaalgo[i].first;
+        q = commaalgo[i].second;
     switch(algo)
     {
         case 1:
@@ -62,6 +67,15 @@ int main(){
                 statsprint(timeline,"FB-1",lastInstance);
             break;
         }
+        case 7:
+        {
+            vector<char> timeline=fb2i(processes,lastInstance);
+            if(state == "trace")
+            printOut(timeline,"FB-2i",lastInstance);
+        else if (state == "stats")
+                statsprint(timeline,"FB-2i",lastInstance);
+            break;
+        }
         case 8:
         {
             vector<char> timeline=aging(processes,lastInstance,q);
@@ -74,6 +88,7 @@ int main(){
         default:
             cerr << "Unknown algorithm number" << endl;
         
+    }
     }
 
 

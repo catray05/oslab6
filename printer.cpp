@@ -14,7 +14,7 @@ void printOut(vector<char> timeline, string title, int lastInstance)
                 processes[l].finishtime=t+1;
         }
     }
-    if(algo==8){ //LW AGING!!!!!!!
+    if(title.substr(0,5)=="Aging"){ //LW AGING!!!!!!!
         for(size_t i=0;i<processes.size();i++)
             processes[i].finishtime=lastInstance;
     }
