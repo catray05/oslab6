@@ -23,8 +23,7 @@ const char IDLE = '%'; //idle blnesba ll cpu, de ay symbol 3ady 3shan bs lama n 
 
 
 
-extern int algo;
-extern int q;
+extern vector<pair<int,int>> commaalgo;;
 extern string state;
 extern int lastInstance;
 extern int processnumber;

@@ -90,7 +90,7 @@ void statsprint(vector<char> timeline,string title, int lastInstance)
         
    }
    double turnaroundMean = turnaroundSum / processes.size();
-   cout << " " << fixed << setprecision(2) << turnaroundMean << "|";
+   cout << fixed << setprecision(2) << setw(5) << turnaroundMean << "|";
 
    cout<<endl;
 
@@ -109,7 +109,7 @@ void statsprint(vector<char> timeline,string title, int lastInstance)
         
    }
    double normTurnMean = normTurnSum / processes.size();
-   cout << " " << fixed << setprecision(2) << normTurnMean << "|";
+   cout << " " << fixed << setprecision(2) << normTurnMean <<  "|";
 
    cout<<endl;
 

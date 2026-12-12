@@ -14,6 +14,10 @@ void printOut(vector<char> timeline, string title, int lastInstance)
                 processes[l].finishtime=t+1;
         }
     }
+    if(title.substr(0,5)=="Aging"){ //LW AGING!!!!!!!
+        for(size_t i=0;i<processes.size();i++)
+            processes[i].finishtime=lastInstance;
+    }
 
 
     cout << left << setw(6) << title; //pad to the left 6 characters 3shan lw titles 22sr mn tanya yakhdo nfs mesa7a

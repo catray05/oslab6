@@ -2,10 +2,11 @@
 #include <string>
 #include <vector>
 #include <iostream>
+#include <sstream>
 using namespace std;
 
-int algo;
-int q = -1;
+
+vector<pair<int,int>> commaalgo;
 string state;
 int lastInstance;
 int processnumber;
@@ -13,19 +14,27 @@ vector <Process> processes = {};
 
 
 
-
 void parsing(){
 
+
+
+    
     getline(cin,state);
 
 
+
+    string line;
+    getline(cin,line);
+    stringstream ss(line);
     string token;
-    getline(cin,token);
-    
-    size_t pos = token.find('-');
+    int algo, q;
+    while( getline(ss,token,','))
+    {
+        q = -1;
+        size_t pos = token.find('-');
     if(pos == string::npos) {
-        //mfish - , rkm wahed
-        algo = stoi(token);
+             //mfish - , rkm wahed
+             algo = stoi(token);
     }
     else {
         string first = token.substr(0,pos);
@@ -34,6 +43,12 @@ void parsing(){
         q = stoi(second);
         
     }
+    commaalgo.push_back(make_pair(algo,q));
+
+    }
+
+    
+    
 
     string lastinst;
     getline(cin,lastinst);
@@ -64,19 +79,12 @@ void parsing(){
         string arrtime = pinformation.substr(pos+1,pos2-pos-1);
         p.arrivaltime = stoi(arrtime);
 
-        if (algo == 8)
-        {
-            string pr = pinformation.substr(pos2+1);
-            p.priority = stoi(pr);
-        }
-        else{
-            string st = pinformation.substr(pos2+1);
-            p.servicetime = stoi(st);
-        }
         
+        int temp = stoi(pinformation.substr(pos2+1));
+        p.servicetime = p.priority = temp;
         }
         processes.push_back(p);
-;        count = count - 1;
+       count = count - 1;
     }
 
 
